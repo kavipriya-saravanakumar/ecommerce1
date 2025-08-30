@@ -1,0 +1,58 @@
+.women-container {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .women-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+    color: brown;
+  }
+  
+  .women-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 15px;
+    transition: transform 0.2s;
+    color: brown;
+  }
+  
+  .women-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .women-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+  
+  .women-card h3 {
+    margin: 10px 0 5px;
+    color: brown;
+  }
+  
+  .women-card p {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: brown;
+  }
+  
+  .women-card button {
+    background: #007bff;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .women-card button:hover {
+    background: #0056b3;
+  }
+  

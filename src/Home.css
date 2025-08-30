@@ -1,0 +1,118 @@
+.body{
+    background-color: brown;
+
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #333;
+    color: aliceblue;
+}
+
+.head-name{
+    font-size: 30px;
+    font-family: Cambria;
+    font-style: italic;
+}
+
+.main-text{
+    font-size: 30px;
+    font-family:Cambria;
+}
+
+.navlink{
+    display: flex;
+    gap: 20px;
+
+}
+.navlink button {
+    background-color:brown;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 6px 12px;
+    margin-right: 20px;
+    text-align: center;
+    align-items: center;
+  }
+
+  .nav-links button:hover {
+    text-decoration: underline;
+  }
+
+
+  .login-btn1 {
+    background-color:brown;
+    color: aliceblue;
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 20px;
+    margin-top: 10px;
+
+}
+
+.login-btn:hover{
+    background-color: black;
+}
+.cart-btn1 {
+    background-color:brown;
+    color: aliceblue;
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 20px;
+    margin-top: 10px;
+    margin-left: 900px;
+    width: 80px;
+
+}
+
+.cart-btn:hover{
+    background-color: black;
+}
+
+.footer {
+    background-color: #333;
+    color: aliceblue;
+    text-align: center;
+    margin-top: 163px;
+    padding: 5px 10px;
+}
+
+.main {
+    background-color: brown;
+    padding: 100px;
+}
+
+.main-content {
+    display: flex;          /* enable side-by-side */
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+  }
+  
+  /* Left text */
+  
+  /* Right side image or login box */
+  .main-side {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .main-image {
+    
+    width: 80%;
+    max-width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+  
